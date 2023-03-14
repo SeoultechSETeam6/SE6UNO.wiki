@@ -1,0 +1,21 @@
+# Contents
+- 클래스 다이어그램 확인
+- BackLog 분배
+
+
+# In Progress
+
+
+# To Do
+
+
+
+***
+# Participants
+* [yhj0329](https://github.com/yhj0329)
+* [az0t0](https://github.com/az0t0)
+* [AzureSoda](https://github.com/AzureSoda)
+* []()
+
+# Date
+ 2023.03.17
