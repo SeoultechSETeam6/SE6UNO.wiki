@@ -7,6 +7,11 @@
 
 
 # In Progress
+- 유혁진 : BackLog 완성, 클래스 다이어그램 작성
+- 김경준 : 클래스 다이어그램 작성
+- 신희연 : 클래스 다이어그램 작성
+- 이상욱 : 클래스 다이어그램 작성
+클래스 다이어그램 확인은 [맴버 활동 문서](https://github.com/SeoultechSETeam6/SE6UNO/wiki/Member)에서 확인
 
 
 # To Do
