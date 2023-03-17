@@ -6,4 +6,6 @@
 
 # [김경준](https://github.com/AzureSoda)
 * [클래스 다이어그램](https://github.com/SeoultechSETeam6/SE6UNO/wiki/%ED%81%B4%EB%9E%98%EC%8A%A4%EB%8B%A4%EC%9D%B4%EC%96%B4%EA%B7%B8%EB%9E%A8_%EA%B9%80%EA%B2%BD%EC%A4%80)
+
 # [신희연](https://github.com/RTPC01)
+- [클래스 다이어그램](https://github.com/SeoultechSETeam6/SE6UNO/wiki/%ED%81%B4%EB%9E%98%EC%8A%A4-%EB%8B%A4%EC%9D%B4%EC%96%B4%EA%B7%B8%EB%9E%A8-%EC%8B%A0%ED%9D%AC%EC%97%B0)
