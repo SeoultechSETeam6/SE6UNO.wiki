@@ -3,6 +3,8 @@ Welcome to the SE6UNO wiki!
 ## Meeting Log
 * [Meeting Log #1](https://github.com/SeoultechSETeam6/SE6UNO/wiki/Meeting-Log-%231)
 * [Temp Meeting Log #1](https://github.com/SeoultechSETeam6/SE6UNO/wiki/Temp-Meeting-Log-%231)
+* [Meeting Log #2](https://github.com/SeoultechSETeam6/SE6UNO/wiki/Meeting-Log-%232)
+* [Meeting Log #3](https://github.com/SeoultechSETeam6/SE6UNO/wiki/Meeting-Log-%233)
 
 ## Document
 * [To do List - Trello](https://trello.com/b/diyPaEBC/team-06)
