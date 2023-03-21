@@ -3,6 +3,7 @@
 - Pull Request 한 거 서로 피드백
 - Merge 가능한 사람 확인
 - 각자 BackLog 가져가기
+- 게임 사운드 상의
 - mac과 윈도우 한글 글꼴 확인
 
 # In Progress
