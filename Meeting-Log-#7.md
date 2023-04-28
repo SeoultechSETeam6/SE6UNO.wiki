@@ -16,9 +16,6 @@
 - 김경준 : 업적 설계 및 디자인 / req3 Trello 제작
 - 이상욱 : InGame code refactoring
 
-앞으로 회의는 월, 금 시간은 당일날 카톡으로 정하기
-다음 회의는 2023.04.28
-
 ***
 # Participants
 * [yhj0329](https://github.com/yhj0329)
