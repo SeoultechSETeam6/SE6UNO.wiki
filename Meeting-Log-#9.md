@@ -11,10 +11,10 @@
 - 이상욱 : 저장경로 code refactoring
 
 # To Do
-- 유혁진 : 설정 변경시 적용 구현, 
+- 유혁진 : 설정 변경시 적용 구현, 업적 구현
 - 신희연 : StageA, StageB, StageC, StageD Strategy 구현
 - 김경준 : Trello 세분화, Issue, 게임 설명 md파일 만들기
-- 이상욱 : 
+- 이상욱 : SingleGame refactoring한 거 상욱님 refactoring 설정 바꾸기.
 
 ***
 # Participants
