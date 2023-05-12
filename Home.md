@@ -11,6 +11,7 @@ Welcome to the SE6UNO wiki!
 * [Meeting Log #7](https://github.com/SeoultechSETeam6/SE6UNO/wiki/Meeting-Log-%237)
 * [Meeting Log #8](https://github.com/SeoultechSETeam6/SE6UNO/wiki/Meeting-Log-%238)
 * [Meeting Log #9](https://github.com/SeoultechSETeam6/SE6UNO/wiki/Meeting-Log-%239)
+* [Meeting Log #10](https://github.com/SeoultechSETeam6/SE6UNO/wiki/Meeting-Log-%240)
 
 ## Document
 * [To do List - Trello](https://trello.com/b/diyPaEBC/team-06)
